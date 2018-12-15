@@ -1,5 +1,3 @@
-# Article 1 - Name
-
 **Section 1**: The name of this organization shall be the Student Government Association (SGA). 
 
 >### Editor's Note
